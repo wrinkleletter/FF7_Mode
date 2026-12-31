@@ -3,6 +3,9 @@ FF7 람쥐썬더님 SD/HD패치 모드 안드포팅 버전입니다.
 
 람쥐썬더님 께서 제작하시고 배포하셨던 SD/HD모드패치가 적용된 FF7를 안드로이드로 포팅한 앱 입니다.
 
+<img width="850" height="531" alt="1798641638" src="https://github.com/user-attachments/assets/b9abbf22-8450-44e9-9487-414d14c66a60" />
+
+
 <사전준비물>
 1. 스팀버전 FF7
 2. 람쥐썬더님 SD패치 (https://gall.dcinside.com/mgallery/board/view/?id=retrogame&no=225380)
